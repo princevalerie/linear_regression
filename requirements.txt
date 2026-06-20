@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+matplotlib
+seaborn
+langchain-nvidia-ai-endpoints
+PyPDF2
+python-dotenv
